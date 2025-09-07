@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <title> Rolling Vibes 🚴🏻 </title>
+  <meta charset="utf-8" />
+  <style>
+    /* 타이포 & 레이아웃 */
+    html { font-size: 18px; }
+    h1 { font-size: 2.2rem; margin: 22px 0 10px; text-align:center; letter-spacing:-0.5px; }
+    h2 { text-align:center; margin-top:18px; margin-bottom:10px; }
+    p  { font-size:1.1rem; margin:8px 0 10px; text-align:center; }
+
+    /* 테마 변수 (봄 기본값) */
+    :root {
+      --bg:#fff0f5; --text:#274046; --link:#2575fc; --accent:#18854b;
+      --chip: rgba(255,255,255,0.65);
+      --shadow: 0 10px 30px rgba(0,0,0,0.08);
+      --g1:#fff0f5; --g2:#e6ffe6;
+    }
+    body.fall{
+      --bg:#fff3e0; --text:#3d2c2e; --link:#8a4b2e; --accent:#c5602a;
+      --g1:#ffe8d6; --g2:#ffd7ba;
+    }
+
+    /* 배경/색상 */
+    html,body{height:100%}
+    body{
+      margin:0; color:var(--text);
+      font-family: ui-sans-serif, -apple-system, Segoe UI, Roboto, "Noto Sans KR", Arial, sans-serif;
+      background:
+        radial-gradient(1200px 800px at 10% -10%, var(--g1), transparent 60%),
+        radial-gradient(1000px 700px at 110% 20%, var(--g2), transparent 60%),
+        var(--bg);
+      transition: background 400ms ease, color 250ms ease;
+    }
+
+    /* 링크 */
+    a{ color:var(--link); text-decoration:none; transition:opacity .15s, transform .15s; }
+    a:hover{ opacity:.9; transform:translateY(-1px); }
+
+            /* 상단 타이틀 */
+    h1 {
+      margin: 24px 0 8px;
+      text-align: center;
+      letter-spacing: -0.5px;
+    }
+    h1 a {
+      text-decoration: none;
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 14px;
+      background: var(--bg-accent);
+      backdrop-filter: blur(6px);
+      box-shadow: var(--shadow);
+      transition: transform 150ms ease;
+      display: inline-block;
+    }
+    h1 a:hover { transform: translateY(-1px); }
+
+    /* 추천 코스 배지 (클래스 존중) */
+    .추천코스{
+      font-weight:800; color:var(--accent);
+    }
+
+    /* 버튼(테마, 라이딩 Kick 공통) */
+    input[type="button"]{
+      appearance:none; border:0; cursor:pointer;
+      padding: 12px 18px; margin: 10px 8px; display:inline-block;
+      font-size:1rem; font-weight:700; color:var(--text);
+      background: var(--chip); border-radius:999px;
+      box-shadow: var(--shadow);
+      transition: transform .12s ease, box-shadow .2s ease;
+    }
+    input[type="button"]:hover{ transform:translateY(-1px); }
+
+    /* 이미지 카드 */
+    img{ display:block; margin:14px auto; border-radius:16px; box-shadow:var(--shadow); max-width:90%; height:auto }
+
+    /* 불릿 칩 */
+    ul{ list-style:none; padding:0; margin: 8px auto; text-align:center; }
+
+  </style>
+</head>
+
+<body class="spring">
+  <h1><a href="design.html">Level Up Rides 🚴🏻</a></h1>
+
+  <p> <span class="추천코스"> 추천 코스</span></p>
+
+  <p><img src="IMG_0816.jpg" width="400"></p>
+
+  <h2>🌊 Intermediate - 아라 자전거길 </h2>
+  <p>아라 자전거길
+    <input type ="button" value="라이딩 Kick" onclick="alert('🌅 인천 앞바다에서 노을 감상')">
+  </p>
+  <p>한강에서 출발해 운하를 지나 인천 앞바다까지 달리며, 강·운하·바다 풍경을 한 번에 즐길 수 있어요!</p>
+  <ul>
+    <li> 난이도 : 🚴‍♂️ 🚴‍♂️ 중급 라이더에게 적합한 거리와 바람, 길 상태 컨트롤 </li>
+  </ul>
+</body>
+</html>
